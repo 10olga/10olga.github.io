@@ -34,6 +34,10 @@
         grid-gap: 20px;
     }
 
+    #hero {
+        grid-column: span 2;
+    }
+
     section {
         vertical-align: top;
         width: 100%;

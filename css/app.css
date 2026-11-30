@@ -85,6 +85,10 @@ section p {
     margin-bottom: 15px;
 }
 
+#hero {
+    margin-bottom: 20px;
+}
+
 footer {
     text-align: center;
     padding: 20px;
