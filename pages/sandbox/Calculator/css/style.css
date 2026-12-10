@@ -1,0 +1,80 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+@font-face {
+    font-family: lcd;
+    src: url(../font/SUBWT___.ttf);
+}
+
+html {
+    height: 100%;
+    font-size: 62.5%;
+}
+
+body {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background-color: black;
+}
+
+main {
+    width: 90%;
+    height: 100%;
+    /* border: 1px white solid; */
+    justify-self: center;
+    align-self: center;
+}
+
+main input {
+    margin-top: 10px;
+    width: 100%;
+    font-size: 3.5rem;
+    margin-bottom: 10px;
+    background-color: black;
+    color: green;
+    text-align: right;
+    padding: 10px 4px 10px 4px;
+    font-family: lcd;
+    border: 1px solid yellow;
+    border-radius: 4px;
+}
+
+/* IOS Safari fix */
+main input:disabled {
+    color: green;
+    opacity: 1;
+    -webkit-text-fill-color: green;
+}
+
+main section#keyBoard {
+    display: grid;
+    grid-template-rows: minmax(2rem, auto);
+    grid-template-columns: repeat(4, 1fr);
+}
+
+#keyBoard button {
+    grid-template-rows: span 2;
+    font-size: 3.5rem;
+    color: blue;
+}
+
+#keyBoard button[id^="b"] {
+    color: grey;
+}
+
+@media (max-width: 767px) {
+    body {}
+
+    main {}
+
+    main input {}
+}
+
+@media (max-width: 339px) {
+    main {}
+
+}
