@@ -1,4 +1,3 @@
-
 <!DOCTYPE html>
 <html>
 
@@ -28,13 +27,13 @@
     <meta name="apple-mobile-web-app-title" content="Calculator">
 
     <!-- Fixar länkproblem på iPhone som hoppar till safari -->
-    <script>(function(a,b,c){if(c in b&&b[c]){var d,e=a.location,f=/^(a|html)$/i;a.addEventListener("click",function(a){d=a.target;while(!f.test(d.nodeName))d=d.parentNode;"href"in d&&(d.href.indexOf("http")||~d.href.indexOf(e.host))&&(a.preventDefault(),e.href=d.href)},!1)}})(document,window.navigator,"standalone")</script>
+    <script>(function (a, b, c) { if (c in b && b[c]) { var d, e = a.location, f = /^(a|html)$/i; a.addEventListener("click", function (a) { d = a.target; while (!f.test(d.nodeName)) d = d.parentNode; "href" in d && (d.href.indexOf("http") || ~d.href.indexOf(e.host)) && (a.preventDefault(), e.href = d.href) }, !1) } })(document, window.navigator, "standalone")</script>
 </head>
 
 <body>
     <main>
-        <input type="text" id = 'lcd' disabled="disabled">
-        <section id = 'keyBoard'>
+        <input type="text" id='lcd' disabled="disabled">
+        <section id='keyBoard'>
             <button id='b7'>7</button>
             <button id='b8'>8</button>
             <button id='b9'>9</button>
@@ -49,23 +48,25 @@
             <button id='b2'>2</button>
             <button id='b3'>3</button>
             <button id='mul'>x</button>
-            
+
             <button id='comma'>,</button>
             <button id='b0'>0</button>
             <button id='enter'>=</button>
             <button id='div'>/</button>
 
-            <button id='clear' style = 'grid-column: span 4;'>CLEAR</button>
+            <button id='clear' style='grid-column: span 4;'>CLEAR</button>
+            <button id="copy" style="grid-column: span 4;">COPY RESULT</button>
         </section>
 
     </main>
 
 </body>
-    <script>
-        if('serviceWorker' in navigator) {
-            window.addEventListener('load', function() {
-                navigator.serviceWorker.register('/sw.js?v=1.5');
-            });
-        }
-    </script>
+<script>
+    if ('serviceWorker' in navigator) {
+        window.addEventListener('load', function () {
+            navigator.serviceWorker.register('/sw.js?v=1.5');
+        });
+    }
+</script>
+
 </html>

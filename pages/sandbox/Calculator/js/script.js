@@ -42,6 +42,8 @@ function buttonClick(e) {
             setOperator('/')
         } if (btn == "comma") {
             addComma();
+        } if (btn == "copy") {
+            navigator.clipboard.writeText(lcd.value);
         }
     }
 }
