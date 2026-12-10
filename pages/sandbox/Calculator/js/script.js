@@ -81,6 +81,7 @@ function setOperator(operator) {
  * Beräknar och visar resultatet på displayen.
  */
 function calculate() {
+    if (lcd.value == "") return;
     fullcalculation = lcd.value;
     let lastValue = null;
     let currentValue = null;
